@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<odoo>
+    <record id="backup_daily" model="db.backup">
+        <field name="folder">/backup/daily</field>
+        <field name="days_to_keep">14</field>
+        <field name="method">local</field>
+        <field name="backup_format">zip</field>
+    </record>
+</odoo>
