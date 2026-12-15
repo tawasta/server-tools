@@ -23,7 +23,7 @@ addon | version | maintainers | summary
 [auth_signup_mass_action_invite](auth_signup_mass_action_invite/) | 17.0.1.0.1 |  | Send invite mail with mass action
 [auth_signup_parent_company_selection](auth_signup_parent_company_selection/) | 17.0.1.0.0 |  | Allows the user to select their parent partner when they signup
 [auth_signup_partner_firstname](auth_signup_partner_firstname/) | 17.0.1.0.0 |  | Ask user for their firstname and lastname when registering
-[auth_signup_portal_user_custom_redirect_after_signup](auth_signup_portal_user_custom_redirect_after_signup/) | 17.0.1.0.0 |  | Add support for redirecting to a user-specific page after signup email
+[auth_signup_portal_user_custom_redirect_after_signup](auth_signup_portal_user_custom_redirect_after_signup/) | 17.0.1.0.1 |  | Add support for redirecting to a user-specific page after signup email
 [auth_signup_portal_user_language_from_website_language](auth_signup_portal_user_language_from_website_language/) | 17.0.1.0.0 |  | Auth Signup: Portal User Language from Website Language
 [auth_signup_verify_email_reset_password_button_text_fix](auth_signup_verify_email_reset_password_button_text_fix/) | 17.0.1.0.0 |  | Fix the poor wording on the password reset page when reached via email
 [base_filter_domain_selector_without_debug_mode](base_filter_domain_selector_without_debug_mode/) | 17.0.1.0.1 |  | Allows regular users to access the text-based domain selector
