@@ -21,7 +21,7 @@
 {
     "name": "Auth Signup: Portal User Custom Redirect After Signup",
     "summary": "Add support for redirecting to a user-specific page after signup email",
-    "version": "17.0.1.0.0",
+    "version": "17.0.1.0.1",
     "category": "Tools",
     "website": "https://github.com/tawasta/server-tools",
     "author": "Futural",
