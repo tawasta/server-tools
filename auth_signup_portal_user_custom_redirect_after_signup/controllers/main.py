@@ -14,23 +14,21 @@ class AuthSignupPortalUserCustomRedirectHome(AuthSignupHome):
 
         qcontext = super().get_auth_signup_qcontext()
 
-        base_url = request.env["ir.config_parameter"].sudo().get_param("web.base.url")
         portal_user_signup_origin_url = request.params.get(
             "portal_user_signup_origin_url"
         )
+        if not portal_user_signup_origin_url:
+            return qcontext
 
+        base_url = request.env["ir.config_parameter"].sudo().get_param("web.base.url")
         # Don't allow pointing outside the installation base address
-        if (
-            portal_user_signup_origin_url
-            and base_url
-            and portal_user_signup_origin_url.startswith(base_url)
-        ):
+        if base_url and portal_user_signup_origin_url.startswith(base_url):
             qcontext["portal_user_signup_origin_url"] = portal_user_signup_origin_url
         else:
             _logger.info(
-                "URL {} does not match base url {}, skipping".format(
-                    portal_user_signup_origin_url, base_url
-                )
+                "URL %s does not match base url %s, skipping",
+                portal_user_signup_origin_url,
+                base_url,
             )
 
         return qcontext
